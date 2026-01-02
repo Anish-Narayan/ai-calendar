@@ -1,0 +1,37 @@
+/* Reset and Base Styles */
+:root {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light; /* Force light mode for that clean Google look */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5; /* Light grey background like Google Workspace */
+  min-height: 100vh;
+  display: block; /* Remove the center-items logic from Vite */
+}
+
+#root {
+  width: 100%;
+}
+
+/* Scrollbar Styling for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dadce0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bdc1c6;
+}
